@@ -170,7 +170,7 @@ Add the exact headers from section 3. Add your own products and FAQ records.
 
 ### Step 2 — Import the workflow
 
-Download [`whatsapp-ai-customer-messaging.json`](whatsapp-sales-management.json).
+Download [`whatsapp-sales-management.json`](whatsapp-sales-management.json).
 
 In n8n:
 
