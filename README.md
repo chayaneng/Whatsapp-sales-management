@@ -81,7 +81,6 @@ Stores the latest customer and conversation/order information.
 | `delivery_fee` |
 | `Date_&_Time` |
 
-![Customer details sheet](assets/screenshots/customer-details.png)
 
 ### B. `Products`
 
@@ -93,7 +92,6 @@ The product lookup table.
 | Trouser | 120 TK | 5 |
 | Shirt | 250 TK | 8 |
 
-![Products sheet](assets/screenshots/products.png)
 
 Replace the sample products, prices and stock with your own catalog.
 
@@ -109,7 +107,6 @@ The FAQ lookup table.
 | Can I return a product if I don't like it? | Yes, you can return or send back a product you don't like without any additional cost. |
 | Can I get a refund after returning a product? | Yes, you can request a refund if you don't like the product, at no additional cost. |
 
-![FAQ sheet](assets/screenshots/faq.png)
 
 Add or edit questions and answers for your own business.
 
@@ -133,7 +130,6 @@ Stores orders after the workflow's customer-confirmation branch is satisfied.
 | `delivery_fee` |
 | `Date_&_Time` |
 
-![Order details sheet](assets/screenshots/order-details.png)
 
 ## 4. Architecture flow
 
@@ -174,7 +170,7 @@ Add the exact headers from section 3. Add your own products and FAQ records.
 
 ### Step 2 — Import the workflow
 
-Download [`whatsapp-ai-customer-messaging.json`](workflows/whatsapp-ai-customer-messaging.json).
+Download [`whatsapp-ai-customer-messaging.json`](whatsapp-sales-management.json).
 
 In n8n:
 
